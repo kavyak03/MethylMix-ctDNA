@@ -1,9 +1,9 @@
 # ctDNA methylation algorithm prototyping demo (Beta–Binomial EM + QC + validation)
 
-This repo is a **Senior Bioinformatics Scientist–style** artifact designed to look and feel like diagnostics product development:
+This repo demonstrates a ctDNA methylation modeling prototype through the following algorithm:
 
-- model count noise correctly (**Beta–Binomial**)
-- estimate a biologically meaningful latent quantity (**tumor fraction**)
+- model count noise probabilistically (**Beta–Binomial**)
+- estimate tumor fraction latent quantity (**tumor fraction**)
 - expose intermediate evidence (**responsibilities**) for debugging/assay iteration
 - add **QC gates** (depth/sparsity + brittle-mode flags)
 - validate robustness (downsampling) and optionally quantify uncertainty (bootstrap)
